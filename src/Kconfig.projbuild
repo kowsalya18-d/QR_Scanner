@@ -1,0 +1,40 @@
+menu "QR Scanner Configuration"
+
+    config QR_WIFI_SSID
+        string "Wi-Fi SSID"
+        default "YOUR_WIFI_SSID"
+        help
+            SSID (network name) for the ESP32-S3 to connect to.
+
+    config QR_WIFI_PASSWORD
+        string "Wi-Fi Password"
+        default "YOUR_WIFI_PASSWORD"
+        help
+            Wi-Fi password (WPA/WPA2). Leave empty for open networks.
+
+    config QR_MQTT_BROKER_URI
+        string "MQTT Broker URI"
+        default "mqtt://192.168.1.100"
+        help
+            URI of the MQTT broker (e.g., mqtt://192.168.1.100 or mqtt://broker.hivemq.com).
+
+    config QR_MQTT_TOPIC
+        string "MQTT Publish Topic"
+        default "esp32/qr/result"
+        help
+            MQTT topic to publish decoded QR code payloads to.
+
+    config QR_DEBOUNCE_SECONDS
+        int "Duplicate QR Debounce Interval (seconds)"
+        default 3
+        range 0 3600
+        help
+            Minimum interval in seconds before the same QR code payload is published again.
+
+    config QR_SNTP_SERVER
+        string "SNTP Time Server"
+        default "pool.ntp.org"
+        help
+            NTP server used to synchronize system time for UART log timestamps.
+
+endmenu
