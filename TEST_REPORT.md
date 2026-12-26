@@ -57,6 +57,9 @@ $$\text{Success Rate (\%)} = \frac{\text{Successful Decodes}}{\text{Total Attemp
 | Payload | Distance | Angle | Lighting | Attempts | Successful | Failed | Success Rate |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | URL | 5 cm | 0° | Low lighting | 17 | 17 | 0 | 100.0% |
+| Wi-Fi config | 5 cm | 0° | Low lighting | 17 | 15 | 2 | 88.2% |
+| Wi-Fi config | 5 cm | 30° | Low lighting | 60 | 0 | 60 | 0.0% |
+| Wi-Fi config | 10 cm | 0° | Low lighting | 64 | 0 | 64 | 0.0% |
 | URL | 10 cm | 0° | Bright lighting | | | | |
 | URL | 10 cm | 0° | Normal indoor | 68 | 0 | 68 | 0.0% |
 | URL | 10 cm | 0° | Low lighting | | | | |
